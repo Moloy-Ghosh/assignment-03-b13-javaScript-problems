@@ -1,0 +1,1 @@
+console.log("Hi, I am in a home of enjoyable point.")
